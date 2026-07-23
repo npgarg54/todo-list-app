@@ -47,28 +47,6 @@ todo-list-app/
 └── README.md
 
 
-## Getting Started
-
-### 1. Clone the repository
-
-
-git clone https://github.com/YOUR_USERNAME/todo-list-app.git
-
-
-Replace `YOUR_USERNAME` with your GitHub username.
-
-### 2. Open the project folder
-
-
-cd todo-list-app
-
-
-### 3. Run the application
-
-Open `index.html` directly in a web browser.
-
-For a better development experience, open the project in Visual Studio Code and run it using the **Live Server** extension.
-
 ## How to Use
 
 ### Add a task
@@ -170,43 +148,6 @@ The application uses CSS media queries and flexible layouts to support:
 * Desktop screens
 * Tablets
 * Mobile devices
-
-## Screenshots
-
-Add screenshots of the completed application inside a `screenshots` folder and display them here:
-
-
-![Todo List Application](screenshots/todo-list-app.png)
-
-
-## GitHub Deployment
-
-The project can be published using GitHub Pages.
-
-1. Open the repository on GitHub.
-2. Go to **Settings**.
-3. Select **Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Select the `main` branch.
-6. Select the `/root` folder.
-7. Click **Save**.
-
-After deployment, the application will be available at:
-
-
-https://YOUR_USERNAME.github.io/todo-list-app/
-
-
-## Git Commands
-
-
-git init
-git add .
-git commit -m "Build responsive Todo List application"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/todo-list-app.git
-git push -u origin main
-
 
 ## Future Improvements
 
